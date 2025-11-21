@@ -1,0 +1,9 @@
+*.egg-info
+dist
+build/build
+build/docs/build
+tests/*
+*__pycache__
+*.pyc
+.venv
+legacy
